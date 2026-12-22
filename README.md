@@ -1,8 +1,8 @@
 # AdsDetective
 
-**Find out which gaming and esports ads keep running on Meta.**
+**Find out which ads keep running in your market.**
 
-**Who it's for:** marketers, creative strategists and researchers in gaming and esports who want to see which competitors' ads keep running.
+**Who it's for:** paid media teams, creative strategists and account managers who want to see which competitors' ads keep running.
 
 AdsDetective is a small research tool. You pick a topic and a country. It reads Meta's public Ad Library and ranks advertisers by how long their ads stay live. A long run is a useful clue that an ad pays for itself. It is a clue, not proof.
 
@@ -135,7 +135,7 @@ Node.js, plain HTML, CSS and JavaScript, `node:test`. No dependencies.
 
 ## More tools
 
-[Plano](https://amachadod.github.io/plano/), [Minuta](https://amachadod.github.io/minuta/) and [Posta](https://amachadod.github.io/posta/).
+Next step in the same campaign: [Plano](https://amachadod.github.io/plano/) (budget). All tools: [github.com/amachadod](https://github.com/amachadod).
 
 ## License
 
