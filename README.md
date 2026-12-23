@@ -127,7 +127,7 @@ render.yaml          Render setup
 
 ## Brand
 
-Colours: Deep Pompeian Red `#8F2F3D`, Cameo Pink `#E6C9C8`, Dark Tyrian Blue `#27346B`, Light Glaucous Blue `#AFBDCA`. Fonts, all under the SIL Open Font License: Bagel Fat One, Anton and Inter Tight. The detective is an original character. See [`brand/`](brand/).
+The page now has the look of [Oficio](https://amachadod.github.io/oficio/), the set it belongs to. The first identity is kept in [`brand/`](brand/). Its colours: Deep Pompeian Red `#8F2F3D`, Cameo Pink `#E6C9C8`, Dark Tyrian Blue `#27346B`, Light Glaucous Blue `#AFBDCA`. Fonts, all under the SIL Open Font License: Bagel Fat One, Anton and Inter Tight. The detective is an original character. See [`brand/`](brand/).
 
 ## Tech
 

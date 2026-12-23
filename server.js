@@ -19,7 +19,7 @@ const MIME = {
   '.html': 'text/html; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png',
   '.ico': 'image/x-icon', '.txt': 'text/plain; charset=utf-8', '.webmanifest': 'application/manifest+json',
 };
-const CSP = "default-src 'self'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src 'self' data:; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'";
+const CSP = "default-src 'self'; script-src 'unsafe-inline'; style-src 'unsafe-inline' https://amachadod.github.io; font-src https://amachadod.github.io; img-src 'self' data: https://amachadod.github.io; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'";
 
 function createServer(env = process.env, deps = {}) {
   const token = env.META_ACCESS_TOKEN || '';
