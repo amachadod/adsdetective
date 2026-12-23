@@ -2,6 +2,11 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>
+// This demo lives inside Oficio now: opened on its own, it sends you there. Inside Oficio, links to other pages open in a new tab.
+if (top === self) { if (location.hostname === "amachadod.github.io") location.replace("https://amachadod.github.io/oficio/#adsdetective"); }
+else addEventListener("click", (e) => { const a = e.target.closest?.("a[href]"); if (a && /^http/.test(a.href) && a.origin + a.pathname !== location.origin + location.pathname) { a.target = "_blank"; a.rel = "noopener"; } }, true);
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AdsDetective</title>
 <meta name="description" content="Find out which ads keep running in any market. AdsDetective reads Meta's public Ad Library and ranks advertisers by how long their ads stay live.">

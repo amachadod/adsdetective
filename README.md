@@ -6,7 +6,7 @@
 
 AdsDetective is a small research tool. You pick a topic and a country. It reads Meta's public Ad Library and ranks advertisers by how long their ads stay live. A long run is a useful clue that an ad pays for itself. It is a clue, not proof.
 
-👉 **Live demo:** https://amachadod.github.io/adsdetective/ (sample data)
+👉 **Live demo:** [open AdsDetective in Oficio](https://amachadod.github.io/oficio/#adsdetective) (sample data)
 
 Portfolio project by Alberto Machado Domínguez. The advertisers in the demo are fictional.
 
@@ -135,13 +135,13 @@ Node.js, plain HTML, CSS and JavaScript, `node:test`. No dependencies.
 
 ## More tools
 
-Next step in the same campaign: [Plano](https://amachadod.github.io/plano/) (budget). All tools: [github.com/amachadod](https://github.com/amachadod).
+Next step in the same campaign: [Plano](https://amachadod.github.io/oficio/#plano) (budget). All tools: [github.com/amachadod](https://github.com/amachadod).
 
 ## License
 
 MIT. See [LICENSE](LICENSE). Meta, Facebook and Instagram are trademarks of Meta Platforms, Inc. AdsDetective is not affiliated with or endorsed by Meta.
 
-See how it fits together: [https://amachadod.github.io/ai-front-desk/](https://amachadod.github.io/ai-front-desk/)
+Part of [Oficio](https://amachadod.github.io/oficio/), nine tools that work together.
 
 ---
 Built by Alberto Machado Domínguez · [albertomachdom@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=albertomachdom@gmail.com)
